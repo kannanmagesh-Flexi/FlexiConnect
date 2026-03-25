@@ -1,0 +1,6 @@
+@FlexiConnectApi_HostAddress = http://localhost:5002
+
+GET {{FlexiConnectApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
